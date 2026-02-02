@@ -1,0 +1,219 @@
+[
+  {
+    "id": "6",
+    "title": "Chicken Adobo",
+    "description": "A classic Filipino dish of chicken simmered in soy sauce, vinegar, garlic, and spices.",
+    "servings": 4,
+    "ingredients": [
+      "1 kg Chicken pieces",
+      "1/2 cup Soy Sauce",
+      "1/3 cup Cane Vinegar",
+      "6 cloves Garlic, crushed",
+      "2 Bay Leaves",
+      "1 tsp Whole Black Peppercorns",
+      "1 cup Water",
+      "1 tbsp Cooking Oil",
+      "Steamed Rice"
+    ],
+    "instructions": [
+      "In a bowl, combine chicken, soy sauce, garlic, bay leaves, and peppercorns. Marinate for at least 30 minutes.",
+      "Heat oil in a pot over medium heat.",
+      "Remove chicken from marinade and lightly brown on all sides.",
+      "Pour in the marinade and add water.",
+      "Bring to a boil, then lower heat and simmer for 30–40 minutes until chicken is tender.",
+      "Optional: Remove chicken and pan-fry briefly to crisp, then return to sauce.",
+      "Serve hot with steamed rice."
+    ],
+    "isVegetarian": false
+  },
+  {
+    "id": "8",
+    "title": "Garlic Fried Rice",
+    "description": "A simple and flavorful fried rice made with plenty of garlic.",
+    "servings": 2,
+    "ingredients": [
+      "3 cups Cooked Rice (day-old preferred)",
+      "5 cloves Garlic, minced",
+      "2 tbsp Cooking Oil",
+      "Salt",
+      "Optional: Fried Egg"
+    ],
+    "instructions": [
+      "Heat oil in a pan over medium heat.",
+      "Add garlic and sauté until lightly golden.",
+      "Add cooked rice and stir to break up clumps.",
+      "Season with salt and cook until heated through.",
+      "Serve hot, optionally topped with a fried egg."
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": "2",
+    "title": "Vegetable Stir Fry",
+    "description": "A colorful and crunchy vegetable medley with savory soy glaze.",
+    "servings": 2,
+    "ingredients": [
+      "1 cup Broccoli florets",
+      "1 Carrot, sliced",
+      "1 Red Bell Pepper, sliced",
+      "200g Firm Tofu, cubed",
+      "3 tbsp Soy Sauce",
+      "1 tbsp Sesame Oil",
+      "1 tsp Ginger, grated",
+      "Steamed Rice"
+    ],
+    "instructions": [
+      "Press tofu to remove excess water, then cube.",
+      "Heat sesame oil in a wok or large pan.",
+      "Fry tofu until golden brown, then remove from pan.",
+      "Stir fry broccoli, carrot, and bell pepper for 3-5 minutes.",
+      "Add ginger and soy sauce.",
+      "Return tofu to the pan and toss to coat.",
+      "Serve hot over steamed rice."
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": "9",
+    "title": "Lemon Garlic Salmon",
+    "description": "Pan-seared salmon with a bright lemon garlic sauce.",
+    "servings": 2,
+    "ingredients": [
+      "2 Salmon Fillets",
+      "2 cloves Garlic, minced",
+      "1 Lemon (juice)",
+      "1 tbsp Olive Oil",
+      "Salt",
+      "Black Pepper"
+    ],
+    "instructions": [
+      "Season salmon with salt and pepper.",
+      "Heat olive oil in a pan over medium-high heat.",
+      "Cook salmon skin-side down for 4-5 minutes.",
+      "Flip and cook for another 2-3 minutes.",
+      "Add garlic and lemon juice, spoon sauce over salmon.",
+      "Serve immediately."
+    ],
+    "isVegetarian": false
+  },
+  {
+    "id": "5",
+    "title": "Chicken Caesar Salad",
+    "description": "Crisp romaine lettuce with grilled chicken and creamy dressing.",
+    "servings": 2,
+    "ingredients": [
+      "2 Chicken Breasts",
+      "1 head Romaine Lettuce",
+      "Croutons",
+      "Parmesan Cheese",
+      "Caesar Dressing",
+      "Olive Oil"
+    ],
+    "instructions": [
+      "Season chicken breasts with salt and pepper.",
+      "Grill chicken until cooked through, then slice.",
+      "Chop the romaine lettuce.",
+      "Toss lettuce with Caesar dressing.",
+      "Top with sliced chicken, croutons, and shaved parmesan."
+    ],
+    "isVegetarian": false
+  },
+  {
+    "id": "4",
+    "title": "Avocado Toast",
+    "description": "Simple, nutritious, and delicious breakfast or snack.",
+    "servings": 1,
+    "ingredients": [
+      "2 slices Sourdough Bread",
+      "1 Ripe Avocado",
+      "1 tsp Lemon Juice",
+      "Chili Flakes",
+      "Salt",
+      "Pepper"
+    ],
+    "instructions": [
+      "Toast the bread slices until golden.",
+      "Mash the avocado with lemon juice, salt, and pepper.",
+      "Spread the mashed avocado generously over the toast.",
+      "Sprinkle with chili flakes for a bit of heat."
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": "7",
+    "title": "Chickpea Curry",
+    "description": "A warm and comforting vegetarian curry made with chickpeas and aromatic spices.",
+    "servings": 4,
+    "ingredients": [
+      "2 cans Chickpeas, drained",
+      "1 Onion, chopped",
+      "3 cloves Garlic, minced",
+      "1 tbsp Ginger, grated",
+      "1 can Coconut Milk",
+      "2 tbsp Curry Powder",
+      "1 tbsp Tomato Paste",
+      "1 tbsp Cooking Oil",
+      "Salt",
+      "Steamed Rice"
+    ],
+    "instructions": [
+      "Heat oil in a pot over medium heat.",
+      "Sauté onion until soft, then add garlic and ginger.",
+      "Stir in curry powder and tomato paste; cook until fragrant.",
+      "Add chickpeas and coconut milk.",
+      "Simmer for 20 minutes, stirring occasionally.",
+      "Season with salt and serve with steamed rice."
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": "3",
+    "title": "Fluffy Pancakes",
+    "description": "Soft and golden pancakes, perfect for a weekend breakfast.",
+    "servings": 3,
+    "ingredients": [
+      "1.5 cups All-Purpose Flour",
+      "3.5 tsp Baking Powder",
+      "1 tbsp Sugar",
+      "1.25 cups Milk",
+      "1 Egg",
+      "3 tbsp Butter, melted",
+      "Maple Syrup"
+    ],
+    "instructions": [
+      "In a large bowl, whisk together flour, baking powder, and sugar.",
+      "Make a well in the center and pour in milk, egg, and melted butter.",
+      "Mix until smooth (a few lumps are okay).",
+      "Heat a lightly oiled griddle or frying pan over medium-high heat.",
+      "Pour batter onto the griddle, using approximately 1/4 cup for each pancake.",
+      "Brown on both sides and serve hot with maple syrup."
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": "1",
+    "title": "Classic Spaghetti Bolognese",
+    "description": "A rich and hearty meat sauce served over al dente spaghetti.",
+    "servings": 4,
+    "ingredients": [
+      "500g Beef Mince",
+      "400g Spaghetti",
+      "1 can Chopped Tomatoes",
+      "1 Onion",
+      "2 cloves Garlic",
+      "2 tbsp Tomato Paste",
+      "1 tsp Dried Oregano",
+      "Parmesan Cheese"
+    ],
+    "instructions": [
+      "Bring a large pot of salted water to a boil.",
+      "Finely chop the onion and garlic.",
+      "In a large pan, sauté onion and garlic until soft.",
+      "Add beef mince and cook until browned.",
+      "Stir in tomato paste, chopped tomatoes, and oregano. Simmer for 20 minutes.",
+      "Cook spaghetti according to package instructions.",
+      "Toss spaghetti with the sauce and serve with parmesan."
+    ],
+    "isVegetarian": false
+  }
+]
